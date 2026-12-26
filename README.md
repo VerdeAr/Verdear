@@ -5,7 +5,15 @@
 
 <br>
 
-Esse projeto está sendo desenvolvido para as disciplinas de **Fábrica de Software I** e **Fábrica de Software II** da **Universidade Tecnológica Federal do Paraná (UTFPR)**.
+> [!IMPORTANT]
+> **Repositório arquivado (somente leitura).** Este é o monolito legado (Bun, Express, Prisma e templates EJS/Handlebars) do primeiro ciclo do projeto. No segundo semestre de 2026 ele foi substituído por dois repositórios independentes, onde o desenvolvimento continua:
+>
+> - **API REST:** [VerdeAr/backend](https://github.com/VerdeAr/backend) (Express 5, TypeORM e PostgreSQL)
+> - **Interface (SPA):** [VerdeAr/frontend](https://github.com/VerdeAr/frontend) (React 19, Vite e Tailwind)
+>
+> Não abra novas branches nem Pull Requests aqui. O código e os documentos deste repositório ficam só como referência histórica, e as instruções de setup abaixo descrevem o monolito como ele estava quando foi arquivado.
+
+Esse projeto foi desenvolvido para as disciplinas de **Fábrica de Software I** e **Fábrica de Software II** da **Universidade Tecnológica Federal do Paraná (UTFPR)**.
 
 O principal objetivo do **Verdear** é facilitar a conexão do agricultor familiar com os consumidores, simplificando a venda de sua produção. Assim, o consumidor pode comprar diretamente do produtor, garantindo um produto de melhor qualidade, com menor preço e muito mais saudável.
 
